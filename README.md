@@ -1,2 +1,0 @@
-# KaparovaZhanar
-KaparovaZhanar
